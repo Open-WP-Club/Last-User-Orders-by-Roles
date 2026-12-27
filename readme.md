@@ -26,7 +26,8 @@ This tool is especially useful for store managers who need to keep track of cust
 After installation and activation:
 
 - Navigate to `WooCommerce > User Orders by Role` to view and manage settings.
-- Set parameters such as the "Months Difference" for considering a user inactive, the default role for inactive users, and how many users to display per page.
+- Set parameters such as the "Months Difference" for considering a user inactive, the role inactive users are changed to, and how many users to display per page.
+- Only paid orders (Processing, Completed) count as a user's last order. The `user_orders_by_role_order_statuses` filter changes the list.
 - Use the added submenu under WooCommerce to manage and view user roles and order activities.
 
 ## Use Cases and Examples
@@ -39,7 +40,8 @@ After installation and activation:
 To configure the plugin, go to the WooCommerce settings page, find the 'User Orders by Role' tab, and adjust the settings:
 
 - **Months Difference**: Number of months to check for order inactivity.
-- **Default Role**: Role to assign to users who haven't ordered within the specified time.
+- **Default Role**: Role whose users the User Orders by Role page lists when it opens.
+- **Change Inactive Users To**: Role the change button gives a user (Customer by default).
 - **Users Per Page**: Number of users to display per administration page.
 
 <!-- OPENWPCLUB_SPONSORS_START -->
