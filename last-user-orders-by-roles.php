@@ -136,6 +136,14 @@ class Last_User_Orders_By_Roles
                 'custom_attributes' => array('min' => 1),
             ),
             array(
+                'title'    => __( 'Uninstall', 'last-user-orders-by-roles' ),
+                'desc'     => __( 'Keep data when the plugin is deleted', 'last-user-orders-by-roles' ),
+                'desc_tip' => __( 'When unticked, deleting the plugin from the Plugins screen also removes its settings and data.', 'last-user-orders-by-roles' ),
+                'id'       => 'user_orders_by_role_keep_data',
+                'type'     => 'checkbox',
+                'default'  => 'no',
+            ),
+            array(
                 'type' => 'sectionend',
                 'id'   => 'user_orders_by_role_section_end'
             )
