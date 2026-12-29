@@ -5,7 +5,7 @@
  * Tested up to: 7.1.4
  * Plugin URI: https://github.com/Open-WP-Club/Last-User-Orders-by-Roles
  * Description: Displays users' last order dates and allows changing roles based on order inactivity.
- * Version: 0.1.0
+ * Version: 0.2.0
  * Author: Gabriel Kanev
  * Author URI: https://gkanev.com
  * License: GPL-2.0 License
@@ -20,7 +20,7 @@
 
 defined('ABSPATH') || exit;
 
-define('LUOBR_VERSION', '0.1.0');
+define('LUOBR_VERSION', '0.2.0');
 
 add_action('before_woocommerce_init', function () {
     if (class_exists(\Automattic\WooCommerce\Utilities\FeaturesUtil::class)) {
