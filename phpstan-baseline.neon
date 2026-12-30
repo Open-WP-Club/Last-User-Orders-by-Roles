@@ -1,0 +1,79 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Using self outside of class scope\.$#'
+			identifier: outOfClass.self
+			count: 2
+			path: admin/admin-page.php
+
+		-
+			message: '#^Variable \$inactive_before might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: admin/admin-page.php
+
+		-
+			message: '#^Variable \$paged might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: admin/admin-page.php
+
+		-
+			message: '#^Variable \$roles might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: admin/admin-page.php
+
+		-
+			message: '#^Variable \$selected_role might not be defined\.$#'
+			identifier: variable.undefined
+			count: 4
+			path: admin/admin-page.php
+
+		-
+			message: '#^Variable \$target_role might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: admin/admin-page.php
+
+		-
+			message: '#^Variable \$this might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: admin/admin-page.php
+
+		-
+			message: '#^Variable \$total_pages might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: admin/admin-page.php
+
+		-
+			message: '#^Function wc_get_is_paid_statuses not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: last-user-orders-by-roles.php
+
+		-
+			message: '#^Function wc_get_orders not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: last-user-orders-by-roles.php
+
+		-
+			message: '#^Function woocommerce_admin_fields not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: last-user-orders-by-roles.php
+
+		-
+			message: '#^Function woocommerce_update_options not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: last-user-orders-by-roles.php
+
+		-
+			message: '#^Method Last_User_Orders_By_Roles\:\:get_last_order_date\(\) has invalid return type WC_DateTime\.$#'
+			identifier: class.notFound
+			count: 1
+			path: last-user-orders-by-roles.php

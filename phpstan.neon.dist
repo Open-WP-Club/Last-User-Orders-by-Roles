@@ -1,0 +1,9 @@
+includes:
+	- vendor/openwpclub/dev-tools/phpstan/openwpclub.neon
+	- phpstan-baseline.neon
+
+parameters:
+	paths:
+		- last-user-orders-by-roles.php
+		- uninstall.php
+		- admin
