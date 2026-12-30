@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<ruleset name="last-user-orders-by-roles">
+	<description>Coding standard for last-user-orders-by-roles: the shared Open WP Club rules.</description>
+
+	<file>last-user-orders-by-roles.php</file>
+	<file>uninstall.php</file>
+	<file>admin</file>
+
+	<rule ref="OpenWPClub"/>
+
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="last-user-orders-by-roles"/>
+			</property>
+		</properties>
+	</rule>
+
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="luobr"/>
+				<element value="last_user_orders_by_roles"/>
+			</property>
+		</properties>
+	</rule>
+</ruleset>
